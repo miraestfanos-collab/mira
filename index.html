@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@400..700&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>Egyptian history</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="home">
+    <!-- Header -->
+    <header>
+      <h1>🏛️Ancient Egypt</h1>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="pharaohs.html">Pharaohs</a>
+        <a href="god.html">Gods & Religion</a>
+        <a href="temple.html">Monuments</a>
+        <a href="#map">Map</a>
+        <div class="lang-switcher">
+          <button id="langBtn">Language ▾</button>
+          <div id="langMenu" class="lang-menu">
+            <button data-lang="EN">English</button>
+            <button data-lang="FR">Français</button>
+            <button data-lang="AR">العربية</button>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Side Hieroglyphs -->
+    <div class="hiero-left">𓂀 𓆣 𓋹 𓄿 𓏺 𓇋 𓂀 𓆣 𓋹 𓂀 𓆣 𓋹 𓄿 𓏺 𓇋</div>
+    <div class="hiero-right">𓂀 𓆣 𓋹 𓄿 𓏺 𓇋 𓂀 𓆣 𓋹 𓂀 𓆣 𓋹 𓄿 𓏺 𓇋</div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="img-pill temple"></div>
+      <div class="img-pill temple1"></div>
+      <div class="img-pill temple2"></div>
+      <div class="hero-top-rect"></div>
+      <button id="musicBtn">🔊 Play Music</button>
+      <div class="circle"></div>
+      <div class="diamond"></div>
+      <div id="loader">
+        <div class="triangle">
+          <div class="eye"></div>
+        </div>
+      </div>
+      <h2 id="heroTitle">Ancient <br />Egypt</h2>
+      <p id="heroSubtitle">
+        <span class="diamond-side"></span> The Cradle of Civilization
+        <span class="diamond-side"></span>
+      </p>
+    </section>
+
+    <!-- Pharaohs Section -->
+    <section class="museum-section pharaohs">
+      <div class="section-content">
+        <h2 id="pharaohSectionTitle">Pharaohs</h2>
+        <p id="pharaohSectionText">
+          Explore the powerful rulers of ancient Egypt and their legacies.
+        </p>
+        <div id="pharaohCards" class="cards"></div>
+      </div>
+    </section>
+
+    <!-- Gods Section -->
+    <section class="museum-section">
+      <div class="section-content">
+        <h2 id="godSectionTitle">Gods & Religion</h2>
+        <p id="godSectionText">
+          Discover the rich pantheon of ancient Egyptian deities and their
+          influence on culture and daily life.
+        </p>
+        <div id="godCards" class="cards"></div>
+      </div>
+    </section>
+
+    <!-- Monuments Section -->
+    <section class="museum-section">
+      <div class="section-content">
+        <h2 id="monumentSectionTitle">Monuments</h2>
+        <p id="monumentSectionText">
+          Explore the architectural wonders of ancient Egypt, from pyramids to
+          temples.
+        </p>
+        <div id="monumentCards" class="cards"></div>
+      </div>
+    </section>
+
+    <!-- Map Section -->
+    <h2 id="mapTitle" class="eg">Map of Egypt</h2>
+    <p id="mapText" class="ego">
+      Explore the geography of Ancient Egypt and discover its most important
+      cities along the Nile River.
+    </p>
+    <div class="egypt-map">
+      <img
+        src="https://vemaps.com/uploads/img/eg-03.png"
+        class="map-img"
+        alt="Map of Egypt"
+      />
+     <a href="https://www.google.com/maps?q=Cairo" target="_blank">
+  <div class="marker cairo">
+    <img src="https://i.pinimg.com/736x/aa/6d/2d/aa6d2dd5dcb7dddcdc92c209b1774ef4.jpg">
+    <span>Cairo</span>
+  </div>
+</a>
+     <a href="https://www.google.com/maps?q=Giza+Pyramids" target="_blank">
+  <div class="marker giza"><img src="https://i.pinimg.com/736x/a9/74/c3/a974c38d61ad7712945216b340b5f191.jpg">
+    <span>Giza</span>
+  </div>
+</a>
+
+<a href="https://www.google.com/maps?q=Alexandria+Egypt" target="_blank">
+  <div class="marker alex"><img src="https://i.pinimg.com/1200x/54/6d/a1/546da1d8a7bc91ce5c654f49f9c45feb.jpg">
+    <span>Alexandria</span>
+  </div>
+</a>
+
+<a href="https://www.google.com/maps?q=Luxor+Egypt" target="_blank">
+  <div class="marker luxor"><img src="https://i.pinimg.com/1200x/bb/b4/a2/bbb4a228d7706a593f9ab82ac6ed716d.jpg">
+    <span>Luxor</span>
+  </div>
+</a>
+
+<a href="https://www.google.com/maps?q=Aswan+Egypt" target="_blank">
+  <div class="marker aswan"><img src="https://i.pinimg.com/736x/8f/1d/70/8f1d70274f61232a9f1a7c35a2564821.jpg">
+    <span>Aswan</span>
+  </div>
+</a>
+    <!-- Footer -->
+    <footer>© 2026 Ancient Egypt Project | Web Design Competition/ Arwa</footer>
+ <audio id="bgMusic" loop>
+      <source src="music.mp3" type="audio/mpeg" />
+    </audio>
+  </body>
+    <script src="script.js"></script>
+   
+</html>

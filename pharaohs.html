@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+    <title>Pharaohs of Ancient Egypt</title>
+    <link rel="stylesheet" href="styles.css" />
+    
+</head>
+<body>
+    <header class="sub-header">
+    <h1>🏛️Ancient Egypt</h1>
+    <nav>
+      <a href="index.html">Home</a>
+        <a href="pharaohs.html">Pharaohs</a>
+        <a href="god.html">Gods & Religion</a>
+        <a href="temple.html">Monuments</a>
+        <a href="#map">Map</a>
+      <div class="lang-switcher">
+
+<button id="langBtn">Language ▾</button>
+
+<div id="langMenu" class="lang-menu">
+<button data-lang="EN">English</button>
+<button data-lang="FR">Français</button>
+<button data-lang="AR">العربية</button>
+</div>
+
+</div>
+    </nav>
+    
+  </header>
+
+  <section class="sub-hero pharaohs-hero">
+    <div class="sub-hero-content">
+      <h2 id="pharaohPageTitle">Pharaohs of Ancient Egypt</h2>
+      <p id="pharaohIntro" class="ph">The Pharaohs of Ancient Egypt
+Powerful rulers of ancient times who shaped Egypt’s history through their great achievements and enduring monuments.
+</p class="ph">
+    </div>
+  </section>
+  <section class="pharaoh-map">
+    <section class="pharaoh-map">
+   
+  <div class="king king-ramesses">
+    <div class="king-image ra"></div>
+    <div class="king-info">
+     <h3 id="ramessesTitle">Ramesses II</h3>
+      <p id="ramessesDesc">
+        Ramesses II (1306–1213 BC). One of the most powerful pharaohs, known for military campaigns and the Abu Simbel temples.
+     
+Full throne name: Usermaatre Setepenre – Ramesses Meryamun.
+Member of the 19th Dynasty of the New Kingdom.
+Born around 1303 BCE.
+Son of Pharaoh Seti I.
+Became king in 1279 BCE.
+He received early military and administrative training.
+      </p >
+    </div>
+  </div>
+
+  <div class="king king-cleopatra">
+    <div class="king-image cl"></div>
+    <div class="king-info">
+      <h3 id="cleopatraTitle">Cleopatra VII</h3>
+     <p id="cleopatraDesc">
+        Cleopatra VII (69–30 BC). The last active ruler of Ancient Egypt, famous for her intelligence and political skill.
+     
+Full name: Cleopatra VII Philopator (“lover of her father”).
+Member of the Ptolemaic Dynasty of Greek-Macedonian origin.
+Born in 69 BCE in Alexandria.
+Daughter of Ptolemy XII.
+First Ptolemaic ruler known to learn the Egyptian language.
+She ruled during a time of Roman expansion and political instability.
+      </p>
+    </div>
+  </div>
+
+  <div class="king king-tut">
+    <div class="king-image tut"></div>
+    <div class="king-info">
+      <h3 id="tutTitle">Tutankhamun</h3>
+
+<p id="tutDesc">
+        Tutankhamun (1341–1323 BC). Known for his intact tomb and iconic golden mask.
+
+Birth name: Tutankhaten (“Living image of Aten”).
+Later name: Tutankhamun (“Living image of Amun”).
+Member of the 18th Dynasty of the New Kingdom.
+Born around 1341 BCE.
+Believed to be the son of Pharaoh Akhenaten.
+Lived during a period of religious upheaval.
+He ruled during a transitional era as Egypt restored its traditional religious practices after Akhenaten’s monotheistic reforms.
+      </p >
+    </div>
+  </div>
+
+  <div class="king king-hatshepsut">
+    <div class="king-image ht"></div>
+    <div class="king-info">
+      <h3 id="hatsTitle">Hatshepsut</h3>
+
+<p id="hatsDesc">
+        One of Egypt’s most successful female pharaohs, known for trade expeditions and grand temples.
+Throne name: Maatkare Hatshepsut.
+Member of the 18th Dynasty of the New Kingdom.
+Born around 1507 BCE.
+Daughter of Thutmose I and Queen Ahmose.
+Great Royal Wife of Thutmose II.
+She grew up in a strong royal environment and received religious and administrative education.
+      </p >
+    </div>
+  </div>
+</section>
+</section>
+
+<button class="watch-btn" onclick="toggleVideo()">▶ Watch</button>
+
+<video id="pharaohVideo" class="pharaoh-video" controls>
+  <source src="vid.mp4" type="video/mp4">
+</video>
+<script src="script.js"></script>
+</body>
+</html>
